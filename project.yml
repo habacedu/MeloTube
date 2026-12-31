@@ -1,0 +1,25 @@
+name: MeloTube
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MeloTube:
+    type: application
+    platform: iOS
+    sources: [MeloTube]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: personal.melotube.sleepplayer
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "2"
+    info:
+      path: MeloTube/Info.plist
+      properties:
+        CFBundleDisplayName: MeloTube
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
